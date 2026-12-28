@@ -54,5 +54,54 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/Myzcmjd9HJrqsbTc_gwinnett-county-rents-hero-1680x1080.png?auto=format,compress",
     "stamp": "3291029:1792663235"
+  },
+  "images/v2/01-atlanta-map.png": {
+    "id": "7MS9I8o9DDcI66PG",
+    "width": 1600,
+    "height": 1739,
+    "url": "https://images.prismic.io/data4thepeople/7MS9I8o9DDcI66PG_01-atlanta-map.png?auto=format,compress",
+    "stamp": "360660:1798484981"
+  },
+  "images/v2/02-least-affordable.png": {
+    "id": "RUyzxSx0zy40ppjI",
+    "width": 1600,
+    "height": 1200,
+    "url": "https://images.prismic.io/data4thepeople/RUyzxSx0zy40ppjI_02-least-affordable.png?auto=format,compress",
+    "stamp": "91696:1798484957"
+  },
+  "images/v2/03-rentals-within-reach.png": {
+    "id": "IVnI7v8XMb0_NXEJ",
+    "width": 1600,
+    "height": 1250,
+    "url": "https://images.prismic.io/data4thepeople/IVnI7v8XMb0_NXEJ_03-rentals-within-reach.png?auto=format,compress",
+    "stamp": "103661:1798484957"
+  },
+  "images/v2/04-income-vs-rent.png": {
+    "id": "RHqdMUiW0dovfXgK",
+    "width": 1600,
+    "height": 1350,
+    "url": "https://images.prismic.io/data4thepeople/RHqdMUiW0dovfXgK_04-income-vs-rent.png?auto=format,compress",
+    "stamp": "160279:1798484958"
+  },
+  "images/v2/05-new-to-market-rents.png": {
+    "id": "fWapiMcq2VbUM5j-",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/fWapiMcq2VbUM5j-_05-new-to-market-rents.png?auto=format,compress",
+    "stamp": "90942:1798484958"
+  },
+  "images/v2/06-older-apartment-rents.png": {
+    "id": "McR-1O9rcySEY6v_",
+    "width": 1600,
+    "height": 1100,
+    "url": "https://images.prismic.io/data4thepeople/McR-1O9rcySEY6v__06-older-apartment-rents.png?auto=format,compress",
+    "stamp": "106948:1798484958"
+  },
+  "images/v2/07-renter-pay.png": {
+    "id": "py-DQQB8KYMmssp3",
+    "width": 1600,
+    "height": 2700,
+    "url": "https://images.prismic.io/data4thepeople/py-DQQB8KYMmssp3_07-renter-pay.png?auto=format,compress",
+    "stamp": "335166:1798485250"
   }
 }

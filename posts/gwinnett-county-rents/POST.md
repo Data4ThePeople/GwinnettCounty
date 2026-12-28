@@ -23,15 +23,19 @@ Last week, we dug into our [Rentals Within Reach](https://www.data4thepeople.com
 
 Today, we went hunting on the opposite side of the ledger – the counties that were the least affordable for renters. Interestingly, three of the ten least affordable counties outside college counties were in the Atlanta metro area. But one county stood out from the rest – Gwinnett County, situated northeast of downtown Atlanta. Gwinnett County had just 10.5% of rental units “within reach” of the median renter household income. We define within reach as a rent of no more than 30% of the median renter household’s after-tax income. 
 
-![Map of the 29 counties of the Atlanta metro area, shaded red by the share of rentals within reach in 2020-2024, brighter for smaller shares. Gwinnett County, northeast of downtown Atlanta and outlined, is lowest at 10.5%. Clayton is 11.0%, DeKalb 14.0%, Henry 18.2%, Cobb 23.9% and Fulton 24.6%. Outer counties run higher, up to 70.0% in Haralson County.](images/01-atlanta-map.png)
-*Source: Data 4 The People, Rentals Within Reach, from Census Bureau American Community Survey 5-year estimates, 2020-2024. County lines: Census Bureau, 2024.*
+#### Rentals within reach in metro Atlanta, by county
+
+![Map of the 29 counties of the Atlanta metro area, shaded blue by the share of rentals within reach in 2020-2024, darker for smaller shares. Gwinnett County, northeast of downtown Atlanta and outlined in orange, is lowest at 10.5%. Clayton is 11.0%, DeKalb 14.0%, Henry 18.2%, Cobb 23.9% and Fulton 24.6%. Outer counties run higher, up to 70.0% in Haralson County.](images/v2/01-atlanta-map.png)
+*Share of rentals within reach of the median renter household, 2020-2024, for the 29 counties of the Atlanta metro area. Darker blue means a smaller share. Striped counties have low-reliability estimates. Source: Data 4 The People, Rentals Within Reach, from Census Bureau American Community Survey 5-year estimates, 2020-2024. County lines: Census Bureau, 2024.*
 
 ## The lowest share in the country, outside college counties
 
 Nationally, Gwinnett's 10.5% was the lowest of the 1,922 counties we ranked, leaving out college counties. We ranked counties with at least 1,000 rentals and reliable survey estimates.
 
-![Bar chart of the 10 counties with the lowest share of rentals within reach in 2020-2024, leaving out college counties. Gwinnett County, Georgia, is lowest at 10.5%, followed by Clayton County, Georgia, at 11.0%, Lincoln County, New Mexico, at 11.8% and DeKalb County, Georgia, at 14.0%. The rest range from 14.2% to 15.4%.](images/02-least-affordable.png)
-*Source: Data 4 The People, Rentals Within Reach, from Census Bureau American Community Survey 5-year estimates, 2020-2024.*
+#### The 10 counties with the lowest share within reach
+
+![Bar chart of the 10 counties with the lowest share of rentals within reach in 2020-2024, leaving out college counties. Gwinnett County, Georgia, in blue, is lowest at 10.5%, followed by Clayton County, Georgia, at 11.0%, Lincoln County, New Mexico, at 11.8% and DeKalb County, Georgia, at 14.0%. The rest, in gray, range from 14.2% to 15.4%.](images/v2/02-least-affordable.png)
+*Share of rentals within reach of the median renter household, 2020-2024. Counties with at least 1,000 rentals, leaving out college counties and low-reliability estimates. Source: Data 4 The People, Rentals Within Reach, from Census Bureau American Community Survey 5-year estimates, 2020-2024.*
 
 With college counties included, Gwinnett ranks third, behind Whitman County, Washington (home of Washington State University), and Benton County, Oregon (home of Oregon State University).
 
@@ -39,17 +43,21 @@ With college counties included, Gwinnett ranks third, behind Whitman County, Was
 
 In 2005-2009, 25.5% of Gwinnett's rentals were within reach of its median renter household. By 2020-2024, 10.5% were. The national share was 32% at the start and 31% at the end. Gwinnett added rentals over those years, but the number within reach still fell.
 
-![Stacked bar chart of Gwinnett County rentals in four periods. All rentals grew from 65,800 in 2005-2009 to 85,500, 97,300 and 107,200 in 2020-2024. Rentals within reach were 16,800 (25.5%), then 15,500 (18.1%), then 20,900 (21.5%), then 11,300 (10.5%).](images/03-rentals-within-reach.png)
-*Source: Data 4 The People, Rentals Within Reach, from Census Bureau American Community Survey 5-year estimates. Rentals within reach are the tool's share times its count of rentals.*
+#### Gwinnett’s rentals grew, but fewer were within reach
+
+![Stacked bar chart of Gwinnett County rentals in four periods, with rentals within reach in blue and the rest in gray. All rentals grew from 65,800 in 2005-2009 to 85,500, 97,300 and 107,200 in 2020-2024. Rentals within reach were 16,800 (25.5%), then 15,500 (18.1%), then 20,900 (21.5%), then 11,300 (10.5%).](images/v2/03-rentals-within-reach.png)
+*Rentals with a cash rent in Gwinnett County, rounded to the nearest 100. Totals are on top of the bars. Source: Data 4 The People, Rentals Within Reach, from Census Bureau American Community Survey 5-year estimates. Rentals within reach are the tool's share times its count of rentals.*
 
 ## Rent rose 32%. Renter income rose 8%.
 
 After inflation, Gwinnett's median rent rose 32% from 2005-2009 to 2020-2024, while its median renter household income rose 8%. Among the 15 Atlanta-area counties with at least 10,000 renter households, Gwinnett's gap between the two was one of the widest.
 
-![Scatter plot of 15 Atlanta-area counties, with the change in median renter income across and the change in median rent up, 2005-2009 to 2020-2024, after inflation. Gwinnett, at income up 8% and rent up 32%, sits farthest above the line where the two rose at the same rate. Clayton, DeKalb and Cherokee are close behind it.](images/04-income-vs-rent.png)
-*Source: Census Bureau, American Community Survey 5-year estimates; BLS consumer price index. Gwinnett's income change has a margin of about 5 points either way.*
+#### Rent outran renter income in Gwinnett
 
-For context, look at Newton County. Its median renter household income rose 9%, the closest of these 15 counties to Gwinnett's 8%. Its median rent rose just 14%, paling in comparison to Gwinnett's 32% surge. Newton's income figure has a wide margin, about 13 points either way. 
+![Scatter plot of 15 Atlanta-area counties, with the change in median renter income across and the change in median rent up, 2005-2009 to 2020-2024, after inflation. Gwinnett, in blue at income up 8% and rent up 32%, sits farthest above the dashed line where the two rose at the same rate. Clayton, DeKalb and Cherokee, in gray, are close behind it.](images/v2/04-income-vs-rent.png)
+*Change from 2005-2009 to 2020-2024 after inflation, in the 15 Atlanta-area counties with at least 10,000 renter households. Above the dashed line, rent rose faster than renter income. Source: Census Bureau, American Community Survey 5-year estimates; BLS consumer price index. Gwinnett's income change has a margin of about 5 points either way.*
+
+For context, look at Newton County. Its median renter household income rose 9%, the closest of these 15 counties to Gwinnett's 8%. Its median rent rose just 14%, paling in comparison to Gwinnett's 32% surge. However, to be fair, Newton's income figure has a wide margin, about 13 points either way. 
 
 ## New rentals came in out of reach
 
@@ -63,14 +71,18 @@ Gwinnett added about 41,000 rentals over this period. Three kinds account for ab
 
 The typical rental in each of the three cost more than the median renter household could afford: about $1,250 a month, 30% of its after-tax income. In 2020-2024, older houses rented for a median of about $1,990 and new apartments for $1,870. About 10% of the older houses and 8% of the new apartments were within reach. Houses built since 2010 rented for a median of about $2,500, and 2% were within reach.
 
-![Bar chart of median monthly rent in Gwinnett County in 2020-2024, against the $1,250 the median renter household could afford. Houses built before 2000 $1,990, with 10% within reach. Apartments built 2010 or later $1,870, with 8% within reach. Houses built 2010 or later $2,500, with 2% within reach.](images/05-new-to-market-rents.png)
-*Source: Census Bureau, American Community Survey 5-year microdata. Rents include utilities.*
+#### The rental types that grew most were mostly out of reach
+
+![Bar chart of median monthly rent in Gwinnett County in 2020-2024. A blue line marks the $1,250 the median renter household could afford, and all three gray bars run past it. Houses built before 2000 $1,990, with 10% within reach. Apartments built 2010 or later $1,870, with 8% within reach. Houses built 2010 or later $2,500, with 2% within reach.](images/v2/05-new-to-market-rents.png)
+*Median monthly rent in Gwinnett County, 2020-2024, for the three types that added the most rentals since 2005-2009, rounded to the nearest $10. Apartments are buildings with 5 or more units. Source: Census Bureau, American Community Survey 5-year microdata. Rents include utilities.*
 
 But it gets worse. Not only were the new units out of reach, but the older units that used to be within reach in 2005-2009 moved out of reach too.
 
 Over our study period, Gwinnett lost about 5,500 rentals within reach, despite gaining about 41,000 rentals overall. Most of that drop was in older apartments, built before 2000. Gwinnett had about the same number of them in both periods, but their median rent went from about $860 to $1,660, up 92%. After inflation, that is a 31% rise, while the amount the median renter household could afford rose 8%. In 2005-2009, the median older apartment rented for about $100 more than that amount. By 2020-2024, it was about $400 more.
 
-![Slope chart of Gwinnett County amounts in 2024 dollars for apartments built before 2000. The median rent rose from $1,260 in 2005-2009 to $1,660 in 2020-2024, up 31% after inflation. The amount the median renter household could afford rose from $1,160 to $1,250, up 8%. The gap between them grew from $100 to $410.](images/06-older-apartment-rents.png)
+#### Older apartment rents outran what renters could afford
+
+![Slope chart of Gwinnett County amounts in 2024 dollars for apartments built before 2000. The median rent, in orange, rose from $1,260 in 2005-2009 to $1,660 in 2020-2024, up 31% after inflation. The amount the median renter household could afford, in blue, rose from $1,160 to $1,250, up 8%. The gap between them grew from $100 to $410.](images/v2/06-older-apartment-rents.png)
 *Source: Census Bureau, American Community Survey 5-year microdata; Data 4 The People, Rentals Within Reach. Amounts in 2024 dollars.*
 
 In other words, most of the rentals added cost more than the median renter household could afford, and the older apartments that used to be close to reach rose far faster than renters' income.
@@ -85,8 +97,10 @@ And pay itself showed no measurable rise. After inflation, the median renter who
 
 Few counties with rents rising this fast saw a drop in full-time renter pay. We looked at 37 counties in large metro areas where rent rose 25% or more after inflation and the survey can measure the county on its own. Only two showed a drop in full-time renter pay: Gwinnett, and Cherokee County, also in metro Atlanta. Both drops are within the survey's margin of error, Cherokee's by a wide amount. In the middle county of the group, it rose 15%.
 
-![Bar chart of the change in median earnings of renters who worked full time all year, 2005-2009 to 2020-2024, after inflation, in 37 counties in large metro areas where median rent rose 25% or more after inflation. San Francisco is highest at 44.5%. The middle county rose about 15%. Cobb rose 6.7%, DeKalb 9.9% and Fulton 21.2%. Only Gwinnett, down 3.3%, and Cherokee, down 6.0%, show a drop. Lines on each bar show the margin of error, widest for Cherokee.](images/07-renter-pay.png)
-*Source: Census Bureau, American Community Survey 5-year microdata; BLS consumer price index. Lines show 90% margins: about 5 points either way for Gwinnett and 11 for Cherokee, so the order near the bottom is not certain. Another 44 counties with rent up 25% or more share a microdata area with a neighbor and could not be measured on their own.*
+#### Full-time renter pay where rent rose 25% or more
+
+![Bar chart of the change in full-time renter pay, 2005-2009 to 2020-2024, after inflation, in 37 large-metro counties where rent rose 25% or more. San Francisco is highest at 44.5%. The middle county rose about 15%. Atlanta-area counties are in orange: Cobb rose 6.7%, DeKalb 9.9% and Fulton 21.2%. Only Gwinnett, in blue, down 3.3%, and Cherokee, down 6.0%, show a drop. Lines on each bar show the margin of error, widest for Cherokee.](images/v2/07-renter-pay.png)
+*Change in median earnings of renters who worked full time all year, 2005-2009 to 2020-2024, after inflation, in 37 counties in large metro areas. Source: Census Bureau, American Community Survey 5-year microdata; BLS consumer price index. Lines show 90% margins: about 5 points either way for Gwinnett and 11 for Cherokee, so the order near the bottom is not certain. Another 44 counties with rent up 25% or more share a microdata area with a neighbor and could not be measured on their own.*
 
 ## “Hotlanta” - for rents, not renter incomes
 

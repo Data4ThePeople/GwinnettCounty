@@ -1,0 +1,11 @@
+{
+  "title": "Full-time renter pay where rent rose 25% or more",
+  "caption": "Change in median earnings of renters who worked full time all year, 2005-2009 to 2020-2024, after inflation, in 37 counties in large metro areas. Lines show 90% margins, so the order near the bottom is not certain.",
+  "source": "Census Bureau, American Community Survey 5-year microdata; BLS consumer price index",
+  "source_ids": [],
+  "alt": "Bar chart of the change in full-time renter pay, 2005-2009 to 2020-2024, after inflation, in 37 large-metro counties where rent rose 25% or more. San Francisco is highest at 44.5%. The middle county rose about 15%. Atlanta-area counties are in orange: Cobb rose 6.7%, DeKalb 9.9% and Fulton 21.2%. Only Gwinnett, in blue, down 3.3%, and Cherokee, down 6.0%, show a drop. Lines on each bar show the margin of error, widest for Cherokee.",
+  "width": "wide",
+  "data_through": "2024-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/GwinnettCounty/blob/main/DATASETS.md"
+}

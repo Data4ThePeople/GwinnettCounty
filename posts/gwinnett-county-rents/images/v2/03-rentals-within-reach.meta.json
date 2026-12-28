@@ -1,0 +1,11 @@
+{
+  "title": "Gwinnett’s rentals grew, but fewer were within reach",
+  "caption": "Rentals with a cash rent in Gwinnett County, rounded to the nearest 100. Totals are on top of the bars.",
+  "source": "Data 4 The People, Rentals Within Reach, from Census Bureau American Community Survey 5-year estimates",
+  "source_ids": [],
+  "alt": "Stacked bar chart of Gwinnett County rentals in four periods, with rentals within reach in blue and the rest in gray. All rentals grew from 65,800 in 2005-2009 to 85,500, 97,300 and 107,200 in 2020-2024. Rentals within reach were 16,800 (25.5%), then 15,500 (18.1%), then 20,900 (21.5%), then 11,300 (10.5%).",
+  "width": "column",
+  "data_through": "2024-12-31",
+  "cadence": "5-year periods",
+  "method_link": "https://github.com/Data4ThePeople/GwinnettCounty/blob/main/DATASETS.md"
+}

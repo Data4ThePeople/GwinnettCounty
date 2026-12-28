@@ -1,0 +1,11 @@
+{
+  "title": "Rent outran renter income in Gwinnett",
+  "caption": "Change from 2005-2009 to 2020-2024 after inflation, in the 15 Atlanta-area counties with at least 10,000 renter households. Above the dashed line, rent rose faster than renter income. Gwinnett’s income change has a margin of about 5 points either way.",
+  "source": "Census Bureau, American Community Survey 5-year estimates; BLS consumer price index",
+  "source_ids": [],
+  "alt": "Scatter plot of 15 Atlanta-area counties, with the change in median renter income across and the change in median rent up, 2005-2009 to 2020-2024, after inflation. Gwinnett, in blue at income up 8% and rent up 32%, sits farthest above the dashed line where the two rose at the same rate. Clayton, DeKalb and Cherokee, in gray, are close behind it.",
+  "width": "column",
+  "data_through": "2024-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/GwinnettCounty/blob/main/DATASETS.md"
+}

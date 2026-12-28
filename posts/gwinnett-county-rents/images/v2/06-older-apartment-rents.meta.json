@@ -1,0 +1,11 @@
+{
+  "title": "Older apartment rents outran what renters could afford",
+  "caption": "Gwinnett County, dollars a month in 2024 dollars, rounded to the nearest $10. Older apartments are in buildings with 5 or more units built before 2000. Affordable means 30% of after-tax income.",
+  "source": "Census Bureau, American Community Survey 5-year microdata; Data 4 The People, Rentals Within Reach",
+  "source_ids": [],
+  "alt": "Slope chart of Gwinnett County amounts in 2024 dollars for apartments built before 2000. The median rent, in orange, rose from $1,260 in 2005-2009 to $1,660 in 2020-2024, up 31% after inflation. The amount the median renter household could afford, in blue, rose from $1,160 to $1,250, up 8%. The gap between them grew from $100 to $410.",
+  "width": "column",
+  "data_through": "2024-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/GwinnettCounty/blob/main/DATASETS.md"
+}

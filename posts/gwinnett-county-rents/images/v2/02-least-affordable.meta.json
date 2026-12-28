@@ -1,0 +1,11 @@
+{
+  "title": "The 10 counties with the lowest share within reach",
+  "caption": "Share of rentals within reach of the median renter household, 2020-2024. Counties with at least 1,000 rentals, leaving out college counties and low-reliability estimates.",
+  "source": "Data 4 The People, Rentals Within Reach, from Census Bureau American Community Survey 5-year estimates, 2020-2024",
+  "source_ids": [],
+  "alt": "Bar chart of the 10 counties with the lowest share of rentals within reach in 2020-2024, leaving out college counties. Gwinnett County, Georgia, in blue, is lowest at 10.5%, followed by Clayton County, Georgia, at 11.0%, Lincoln County, New Mexico, at 11.8% and DeKalb County, Georgia, at 14.0%. The rest, in gray, range from 14.2% to 15.4%.",
+  "width": "column",
+  "data_through": "2024-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/GwinnettCounty/blob/main/DATASETS.md"
+}

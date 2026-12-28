@@ -1,0 +1,11 @@
+{
+  "title": "Rentals within reach in metro Atlanta, by county",
+  "caption": "Share of rentals within reach of the median renter household, 2020-2024, for the 29 counties of the Atlanta metro area. Darker blue means a smaller share. Striped counties have low-reliability estimates.",
+  "source": "Data 4 The People, Rentals Within Reach, from Census Bureau American Community Survey 5-year estimates, 2020-2024. County lines: Census Bureau, 2024",
+  "source_ids": [],
+  "alt": "Map of the 29 counties of the Atlanta metro area, shaded blue by the share of rentals within reach in 2020-2024, darker for smaller shares. Gwinnett County, northeast of downtown Atlanta and outlined in orange, is lowest at 10.5%. Clayton is 11.0%, DeKalb 14.0%, Henry 18.2%, Cobb 23.9% and Fulton 24.6%. Outer counties run higher, up to 70.0% in Haralson County.",
+  "width": "wide",
+  "data_through": "2024-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/GwinnettCounty/blob/main/DATASETS.md"
+}

@@ -204,3 +204,4 @@ None.
   Eric's added closing (case study, American Dream) and his call to action
   ("We need to do better..."). Email hero exported at 1200x771, 229KB.
   README updated with the post link. Post complete.
+- 2026-12-28 Redesign: gwinnett-county-rents moved to the new site design (7 pictures, titles, captions and alt text). Later edits on the live page were copied into POST.md first. Pushed to Prismic as a draft in the Migration Release; Eric publishes it. New pictures are in images/v2/.

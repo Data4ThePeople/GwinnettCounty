@@ -1,0 +1,11 @@
+{
+  "title": "The rental types that grew most were mostly out of reach",
+  "caption": "Median monthly rent in Gwinnett County, 2020-2024, for the three types that added the most rentals since 2005-2009, rounded to the nearest $10. Rents include utilities. Apartments are buildings with 5 or more units.",
+  "source": "Census Bureau, American Community Survey 5-year microdata",
+  "source_ids": [],
+  "alt": "Bar chart of median monthly rent in Gwinnett County in 2020-2024. A blue line marks the $1,250 the median renter household could afford, and all three gray bars run past it. Houses built before 2000 $1,990, with 10% within reach. Apartments built 2010 or later $1,870, with 8% within reach. Houses built 2010 or later $2,500, with 2% within reach.",
+  "width": "column",
+  "data_through": "2024-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/GwinnettCounty/blob/main/DATASETS.md"
+}
