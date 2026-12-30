@@ -30,6 +30,8 @@ Today, we went hunting on the opposite side of the ledger – the counties that 
 
 ## The lowest share in the country, outside college counties
 
+::: spacer 5px
+
 Nationally, Gwinnett's 10.5% was the lowest of the 1,922 counties we ranked, leaving out college counties. We ranked counties with at least 1,000 rentals and reliable survey estimates.
 
 #### The 10 counties with the lowest share within reach
@@ -41,6 +43,8 @@ With college counties included, Gwinnett ranks third, behind Whitman County, Was
 
 ## A 59% decline
 
+::: spacer 5px
+
 In 2005-2009, 25.5% of Gwinnett's rentals were within reach of its median renter household. By 2020-2024, 10.5% were. The national share was 32% at the start and 31% at the end. Gwinnett added rentals over those years, but the number within reach still fell.
 
 #### Gwinnett’s rentals grew, but fewer were within reach
@@ -49,6 +53,8 @@ In 2005-2009, 25.5% of Gwinnett's rentals were within reach of its median renter
 *Rentals with a cash rent in Gwinnett County, rounded to the nearest 100. Totals are on top of the bars. Source: Data 4 The People, Rentals Within Reach, from Census Bureau American Community Survey 5-year estimates. Rentals within reach are the tool's share times its count of rentals.*
 
 ## Rent rose 32%. Renter income rose 8%.
+
+::: spacer 5px
 
 After inflation, Gwinnett's median rent rose 32% from 2005-2009 to 2020-2024, while its median renter household income rose 8%. Among the 15 Atlanta-area counties with at least 10,000 renter households, Gwinnett's gap between the two was one of the widest.
 
@@ -60,6 +66,8 @@ After inflation, Gwinnett's median rent rose 32% from 2005-2009 to 2020-2024, wh
 For context, look at Newton County. Its median renter household income rose 9%, the closest of these 15 counties to Gwinnett's 8%. Its median rent rose just 14%, paling in comparison to Gwinnett's 32% surge. However, to be fair, Newton's income figure has a wide margin, about 13 points either way. 
 
 ## New rentals came in out of reach
+
+::: spacer 5px
 
 The problem here is not that rental units in Gwinnett didn't grow. They did. 
 
@@ -89,6 +97,8 @@ In other words, most of the rentals added cost more than the median renter house
 
 ## Renters' pay did not keep up
 
+::: spacer 5px
+
 Why did renter income not keep up? To answer that, we looked at pay: what one renter who worked full time all year earned. Household income adds up everyone in the household, so it can rise even when pay does not, if more people in the household work or work more hours. Pay isolates what renters are getting paid.
 
 Gwinnett's renter households did change. Households with two or more workers went from 34% to 37% of renter households. Among renters who worked, the share working full time all year rose from 66% to 76%. Householders with a bachelor's degree or more went from 23% to 30%. Changes like these can lift household income even when pay stays flat.
@@ -104,6 +114,8 @@ Few counties with rents rising this fast saw a drop in full-time renter pay. We 
 
 ## “Hotlanta” - for rents, not renter incomes
 
+::: spacer 5px
+
 We really tried hard to keep this analysis focused on Gwinnett County. With the lowest percent of rentals within reach among the 1,922 U.S. counties we ranked, outside college counties, it deserved the attention. But notice how all throughout this analysis, other neighboring Atlanta-area counties kept making appearances on the charts. The analysis does not support one neat and tidy cause and effect conclusion encompassing the entire Atlanta metro area, but the data does suggest that something is going on around this city that is making many areas especially difficult for renters. Rental prices are rising like one would expect in Hotlanta, but the incomes aren’t climbing with it. Among the large Atlanta-area counties, Gwinnett had one of the widest gaps between the change in rental prices and renter incomes. But is Gwinnett unique, or is it just where this perfect storm came together around Atlanta? We don’t know… but would love to hear from residents to help fill in the experiential gaps to which the data is blind.
 
 Our other takeaway was how different this was from Dawson County's story. Dawson County was about a small county relying on one large employer, a risk many small counties share. Gwinnett County, from what we can tell, is a math story: what matters is the ratio between your income and your expenses. Over the past twenty years, rising housing costs worked in favor of people who owned homes in Gwinnett and against people who rented. Renters lost especially hard in Gwinnett, but rents are outpacing renter incomes in other places too. When rents outpace renter incomes year after year, it can work like a gravitational pull, widening the gap between the economic prospects of renters and homeowners in America.
@@ -116,6 +128,8 @@ Our job is to provide the tools and analysis to help you understand the data. It
 
 ## What this does not tell you
 
+::: spacer 5px
+
 - **Why.** These are patterns that came alongside the rise in rents. The data does not show what caused them.
 - **Survey estimates.** Every number comes from a survey and has a margin of error. Gwinnett's lead over Clayton, and over the next counties in the Atlanta comparison, is small enough that the order could change.
 - **One way to measure affordability.** "Within reach" uses the tool's default: the median renter household, after taxes, paying 30% of income. Other settings give other rankings.
@@ -123,6 +137,8 @@ Our job is to provide the tools and analysis to help you understand the data. It
 - **Year built.** Households report when their building was built, and some may not know exactly.
 
 ## How we did this
+
+::: spacer 5px
 
 - **Shares within reach** come from our Rentals Within Reach tool, built from Census Bureau American Community Survey 5-year estimates for 2005-2009, 2010-2014, 2015-2019 and 2020-2024. Counties with fewer than 1,000 rentals, or with unreliable estimates, are left out. College counties are the tool's 71 counties where 15% or more of residents age 3 and over are enrolled in college.
 - **Rent and income changes** use the published median gross rent and median renter household income, put in 2024 dollars with the consumer price index.
